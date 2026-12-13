@@ -1,0 +1,6 @@
+dist/
+/coinwatch
+/coinwatch.exe
+*.test
+coverage.out
+.DS_Store
