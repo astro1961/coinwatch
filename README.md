@@ -6,11 +6,23 @@
 
 **COINWATCH** is a fast, `btop`-style terminal dashboard (TUI) for cryptocurrency markets, interactive charts, on-chain network gas monitoring, and personal portfolio tracking. Built in pure Go (`CGO_ENABLED=0`) with [Bubble Tea](https://github.com/charmbracelet/bubbletea), it runs out of the box with zero API keys required.
 
+![Coinwatch Multi-Coin Overlay Dashboard](docs/screenshots/dashboard-overlay.png)
+
 ## Why Coinwatch?
 
 - **Stay in the terminal**: monitor live prices, OHLC candles, volume histograms, network gas fees, and portfolio PnL without keeping heavy browser tabs open.
 - **Zero-config start**: uses public keyless endpoints (`Binance`, `OKX`, `Bybit`, `CoinGecko`, `Blockscout`, `Ethplorer`) with automatic failover, plus an offline `--demo` mode.
 - **Full mouse & keyboard control**: click rows, pin assets, drag to pan history back to TGE/listing, scroll wheel to zoom, and click anywhere on the chart to inspect exact OHLCV values.
+
+---
+
+## Screenshots
+
+### OHLC Candlesticks & Volume Histogram (`1D`)
+![Coinwatch OHLC Candlesticks](docs/screenshots/dashboard-candles.png)
+
+### Braille Multi-Coin Overlay & Localized UI (`RU` / `EN`)
+![Coinwatch Braille Russian UI](docs/screenshots/dashboard-braille-ru.png)
 
 ---
 
